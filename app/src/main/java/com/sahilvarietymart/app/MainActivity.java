@@ -1,4 +1,4 @@
-package com.sahil.varietymart.app;
+package com.sahilvarietymart.app;
 
 import android.app.Activity;
 import android.os.Bundle;
